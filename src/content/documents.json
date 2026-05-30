@@ -2,14 +2,14 @@
   {
     "title": "Declaration of Covenants, Conditions & Restrictions",
     "description": "The governing document for the Stratford Place community.",
-    "file": "/docs/covenants.pdf",
+    "file": "/docs/Stratford_Place_Covenants_2018.pdf",
     "size": "Coming soon",
-    "updated": "2026"
+    "updated": "2018"
   },
   {
     "title": "Bylaws",
     "description": "Operating bylaws of the Stratford Place HOA.",
-    "file": "/docs/bylaws.pdf",
+    "file": "/docs/Startford_Place_Bylaws.pdf",
     "size": "Coming soon",
     "updated": "2026"
   },
@@ -18,13 +18,15 @@
     "description": "Submit this form before any exterior modification.",
     "file": "/docs/arc-request.pdf",
     "size": "Coming soon",
-    "updated": "2026"
+    "updated": "2026",
+    "hidden": true
   },
   {
     "title": "Annual Meeting Minutes",
     "description": "Minutes from the most recent annual homeowners meeting.",
     "file": "/docs/annual-meeting-minutes.pdf",
     "size": "Coming soon",
-    "updated": "2026"
+    "updated": "2026",
+    "hidden": true
   }
 ]

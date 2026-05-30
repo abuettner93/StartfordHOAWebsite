@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import faq from '../content/faq.json';
 import type { FAQCategory } from '../content/types';
 import PageHeader from '../components/PageHeader';
+import { renderRichText } from '../lib/richText';
 
 export default function FAQ() {
   const categories = faq as FAQCategory[];
@@ -66,7 +67,7 @@ export default function FAQ() {
                               className="overflow-hidden"
                             >
                               <p className="pl-12 pr-2 pb-8 font-body text-base leading-relaxed text-ink/75 dark:text-parchment/75 max-w-2xl">
-                                {item.a}
+                                {renderRichText(item.a)}
                               </p>
                             </motion.div>
                           )}

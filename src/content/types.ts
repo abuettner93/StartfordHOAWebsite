@@ -19,4 +19,5 @@ export type Document = {
   file: string;
   size: string;
   updated: string;
+  hidden?: boolean;
 };

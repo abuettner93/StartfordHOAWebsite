@@ -4,7 +4,7 @@ import type { Document } from '../content/types';
 import PageHeader from '../components/PageHeader';
 
 export default function Documents() {
-  const documents = docs as Document[];
+  const documents = (docs as Document[]).filter((d) => !d.hidden);
 
   return (
     <>

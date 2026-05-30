@@ -41,9 +41,9 @@ export default function Home() {
             custom={2}
             className="col-span-12 lg:col-span-3 font-body text-base lg:text-lg leading-relaxed text-ink/75 dark:text-parchment/75 max-w-xs lg:pb-6"
           >
-            A homeowners association serving the residents of Stratford Place — a
-            quiet and peaceful neighborhood in Pelham, Alabama. Documents, board, calendar, all
-            in one place.
+            A homeowners association serving the residents of Stratford Place — an established, welcoming neighborhood
+            in Pelham, Alabama, where young families and longtime residents have built community since 1990.
+            Documents, board, calendar, all in one place.
           </motion.p>
         </div>
 
