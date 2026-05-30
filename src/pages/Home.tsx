@@ -20,19 +20,7 @@ export default function Home() {
   return (
     <>
       {/* Hero */}
-      <section className="max-w-[1400px] mx-auto px-6 lg:px-12 pt-12 lg:pt-24 pb-24 lg:pb-32 relative">
-        <motion.div
-          initial="hidden"
-          animate="visible"
-          variants={fadeUp}
-          custom={0}
-          className="flex items-baseline gap-4 mb-10"
-        >
-          <span className="font-mono text-xs tracking-widest opacity-50">EST. PELHAM, AL</span>
-          <span className="editorial-rule flex-1 max-w-[140px]" />
-          <span className="eyebrow">Vol. I &middot; A Community Record</span>
-        </motion.div>
-
+      <section className="max-w-[1400px] mx-auto px-6 lg:px-12 pt-16 lg:pt-32 pb-24 lg:pb-32 relative">
         <div className="grid grid-cols-12 gap-6 items-end">
           <motion.h1
             initial="hidden"
@@ -54,7 +42,7 @@ export default function Home() {
             className="col-span-12 lg:col-span-3 font-body text-base lg:text-lg leading-relaxed text-ink/75 dark:text-parchment/75 max-w-xs lg:pb-6"
           >
             A homeowners association serving the residents of Stratford Place — a
-            quiet neighborhood in Pelham, Alabama. Documents, board, calendar, all
+            quite and peaceful neighborhood in Pelham, Alabama. Documents, board, calendar, all
             in one place.
           </motion.p>
         </div>
@@ -85,13 +73,9 @@ export default function Home() {
       <section className="max-w-[1400px] mx-auto px-6 lg:px-12 py-24 lg:py-32">
         <SectionLabel number="I." title="From the Board" className="mb-12" />
         <div className="grid grid-cols-12 gap-6 lg:gap-12">
-          <div className="col-span-12 lg:col-span-2 hidden lg:block">
-            <p className="font-display text-7xl text-terracotta leading-none">W</p>
-          </div>
-          <div className="col-span-12 lg:col-span-7">
+          <div className="col-span-12 lg:col-span-9">
             <p className="font-display text-3xl lg:text-4xl leading-snug tracking-tight">
-              <span className="lg:hidden font-display text-7xl text-terracotta leading-none float-left mr-3 -mt-2">W</span>
-              elcome to the digital home of the Stratford Place Homeowners
+              Welcome to the digital home of the Stratford Place Homeowners
               Association — a small record of our community, kept current for the
               residents who call this neighborhood home.
             </p>

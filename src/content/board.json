@@ -1,7 +1,11 @@
 [
-  { "name": "Board Member Name", "role": "President" },
-  { "name": "Board Member Name", "role": "Vice President" },
-  { "name": "Board Member Name", "role": "Treasurer" },
-  { "name": "Board Member Name", "role": "Secretary" },
-  { "name": "Board Member Name", "role": "Member at Large" }
+  { "name": "Natalie Joiner", "role": "President" },
+  { "name": "Alex Buettner", "role": "Vice President" },
+  { "name": "Tyler Hinton", "role": "Treasurer" },
+  { "name": "Heather Holmes", "role": "Secretary" },
+  { "name": "Tim Torbert", "role": "Architectural Committee Chair" },
+  { "name": "Carol Hyatt", "role": "Board Member" },
+  { "name": "Meredith Arant", "role": "Board Member" },
+  { "name": "Kay Ponder", "role": "Board Member" },
+  { "name": "Diane Daffron", "role": "Board Member" }
 ]

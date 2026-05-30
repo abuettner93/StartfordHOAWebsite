@@ -3,7 +3,7 @@ import { useState } from 'react';
 import ThemeToggle from './ThemeToggle';
 
 const links = [
-  { to: '/', label: 'Home', n: '01' },
+  { to: '/', label: 'Home', n: '01', end: true },
   { to: '/board', label: 'Board', n: '02' },
   { to: '/documents', label: 'Documents', n: '03' },
   { to: '/calendar', label: 'Calendar', n: '04' },
@@ -26,11 +26,11 @@ export default function Nav() {
           </Link>
 
           <nav className="hidden lg:flex items-center gap-8">
-            {links.slice(1).map((l) => (
+            {links.map((l) => (
               <NavLink
                 key={l.to}
                 to={l.to}
-                end={l.to === '/'}
+                end={l.end}
                 className={({ isActive }) =>
                   `font-body text-sm tracking-wide relative transition-colors ${
                     isActive
@@ -78,10 +78,11 @@ export default function Nav() {
 
         {open && (
           <nav className="lg:hidden pb-8 pt-2 flex flex-col gap-4 border-t hairline">
-            {links.slice(1).map((l) => (
+            {links.map((l) => (
               <NavLink
                 key={l.to}
                 to={l.to}
+                end={l.end}
                 onClick={() => setOpen(false)}
                 className={({ isActive }) =>
                   `flex items-baseline gap-4 font-display text-3xl ${
