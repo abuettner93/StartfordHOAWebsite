@@ -1,0 +1,58 @@
+[
+  {
+    "category": "Architectural Review (ARC)",
+    "items": [
+      {
+        "q": "Do I need approval before exterior changes?",
+        "a": "Yes. Any exterior modification — paint, fences, additions, landscaping changes — requires written ARC approval before work begins. See the Documents page for the ARC request form and guidelines."
+      },
+      {
+        "q": "How long does ARC review take?",
+        "a": "The committee aims to respond within 30 days of receiving a complete request. Incomplete submissions may delay review."
+      }
+    ]
+  },
+  {
+    "category": "Dues & Finances",
+    "items": [
+      {
+        "q": "When are annual dues due?",
+        "a": "Dues are billed at the start of the calendar year and due by the date specified on the invoice. Reach out via the Contact page for payment questions."
+      },
+      {
+        "q": "What do dues cover?",
+        "a": "Common area maintenance, landscaping at the entrance and shared spaces, insurance, administrative costs, and reserve contributions."
+      }
+    ]
+  },
+  {
+    "category": "Living in Stratford Place",
+    "items": [
+      {
+        "q": "What are the trash and recycling days?",
+        "a": "Pickup is handled by the City of Pelham. Refer to the city's published schedule for current pickup days."
+      },
+      {
+        "q": "Are short-term rentals allowed?",
+        "a": "Please refer to the covenants document on the Documents page for the current policy on rentals and short-term leasing."
+      },
+      {
+        "q": "Who handles street maintenance?",
+        "a": "Public streets are maintained by the City of Pelham. Common area improvements within the neighborhood are managed by the HOA."
+      }
+    ]
+  },
+  {
+    "category": "Contact & Communication",
+    "items": [
+      {
+        "q": "How do I reach the board?",
+        "a": "Use the Contact page on this site. Messages route to the board email and are reviewed regularly."
+      },
+      {
+        "q": "How are residents notified of meetings?",
+        "a": "By email and posting to the announcements section of this site. Make sure your contact info on file with the board is current."
+      }
+    ]
+  }
+]

@@ -1,0 +1,7 @@
+[
+  { "name": "Board Member Name", "role": "President" },
+  { "name": "Board Member Name", "role": "Vice President" },
+  { "name": "Board Member Name", "role": "Treasurer" },
+  { "name": "Board Member Name", "role": "Secretary" },
+  { "name": "Board Member Name", "role": "Member at Large" }
+]
