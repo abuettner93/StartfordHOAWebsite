@@ -4,11 +4,12 @@ import ThemeToggle from './ThemeToggle';
 
 const links = [
   { to: '/', label: 'Home', n: '01', end: true },
-  { to: '/board', label: 'Board', n: '02' },
-  { to: '/documents', label: 'Documents', n: '03' },
+  { to: '/documents', label: 'Documents', n: '02' },
+  { to: '/newsletters', label: 'Newsletters', n: '03' },
   { to: '/calendar', label: 'Calendar', n: '04' },
   { to: '/faq', label: 'FAQ', n: '05' },
-  { to: '/contact', label: 'Contact', n: '06' },
+  { to: '/board', label: 'Board', n: '06' },
+  { to: '/contact', label: 'Contact', n: '07' },
 ];
 
 export default function Nav() {

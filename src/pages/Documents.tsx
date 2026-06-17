@@ -9,7 +9,7 @@ export default function Documents() {
   return (
     <>
       <PageHeader
-        number="03."
+        number="02."
         eyebrow="Governing & Reference Materials"
         title={<>The <span className="italic text-terracotta">Record</span>.</>}
         intro="Covenants, bylaws, forms, and meeting minutes — the documents that govern and inform life in Stratford Place."

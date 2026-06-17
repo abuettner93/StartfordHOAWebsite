@@ -9,7 +9,7 @@ export default function Board() {
   return (
     <>
       <PageHeader
-        number="02."
+        number="06."
         eyebrow="Stewards of the Community"
         title={<>The <span className="italic text-terracotta">Board</span>.</>}
         intro="Residents elected by their neighbors to keep the community's covenants, finances, and shared spaces in good order."

@@ -15,7 +15,9 @@ const fadeUp = {
 };
 
 export default function Home() {
-  const recent = (announcements as Announcement[]).slice(0, 3);
+  const recent = [...(announcements as Announcement[])]
+    .sort((a, b) => b.date.localeCompare(a.date))
+    .slice(0, 3);
 
   return (
     <>

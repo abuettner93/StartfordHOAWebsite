@@ -36,7 +36,7 @@ export default function Contact() {
   return (
     <>
       <PageHeader
-        number="06."
+        number="07."
         eyebrow="Reach the Board"
         title={<>Get in <span className="italic text-terracotta">Touch</span>.</>}
         intro="Questions about the covenants, an ARC request, or something else? Send us a note — messages are reviewed regularly by the board."
