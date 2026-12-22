@@ -30,7 +30,19 @@ export default function Footer() {
             <p className="eyebrow mb-4">Correspondence</p>
             <p className="font-body text-sm text-ink/70 dark:text-parchment/70 leading-relaxed">
               For questions, ARC requests, or general inquiries, please reach the
-              board through our <Link to="/contact" className="link-underline text-ink dark:text-parchment">contact page</Link>.
+              board through our <Link to="/contact" className="link-underline text-ink dark:text-parchment">contact page</Link>,
+              or email{' '}
+              <a href="mailto:board@stratfordplacepelham.org" className="link-underline text-ink dark:text-parchment break-all">
+                board@stratfordplacepelham.org
+              </a>
+              .
+            </p>
+            <p className="font-body text-sm mt-4 text-ink/70 dark:text-parchment/70 leading-relaxed">
+              Stratford Place HOA
+              <br />
+              PO Box 474
+              <br />
+              Pelham, AL 35124
             </p>
           </div>
         </div>

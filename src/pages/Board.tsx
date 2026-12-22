@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion';
+import { Link } from 'react-router-dom';
 import board from '../content/board.json';
 import type { BoardMember } from '../content/types';
 import PageHeader from '../components/PageHeader';
@@ -48,8 +49,13 @@ export default function Board() {
 
         <p className="mt-10 font-body text-sm text-ink/60 dark:text-parchment/60 max-w-2xl">
           Board terms and roles are set by our bylaws. To reach the board on a
-          specific matter, please use the contact page — messages are reviewed by
-          the full board.
+          specific matter, please use the{' '}
+          <Link to="/contact" className="link-underline text-terracotta">contact page</Link>{' '}
+          or email{' '}
+          <a href="mailto:board@stratfordplacepelham.org" className="link-underline text-terracotta break-all">
+            board@stratfordplacepelham.org
+          </a>
+          . Mail can be sent to Stratford Place HOA, PO Box 474, Pelham, AL 35124.
         </p>
       </section>
     </>

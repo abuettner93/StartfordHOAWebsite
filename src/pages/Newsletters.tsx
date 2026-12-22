@@ -71,10 +71,11 @@ export default function Newsletters() {
                   <div className="col-span-12 lg:col-span-3 flex lg:justify-end">
                     <a
                       href={n.file}
-                      download
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="inline-flex items-center gap-2 font-body text-xs uppercase tracking-widest text-terracotta border border-terracotta/40 px-5 py-3 transition-all hover:bg-terracotta hover:text-cream"
                     >
-                      Read PDF <span aria-hidden>&darr;</span>
+                      Read PDF <span aria-hidden>&rarr;</span>
                     </a>
                   </div>
                 </div>

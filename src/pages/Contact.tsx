@@ -57,8 +57,22 @@ export default function Contact() {
                 <p className="font-display text-xl mt-1">Stratford Place HOA</p>
               </div>
               <div>
-                <p className="opacity-60">Locale</p>
-                <p className="font-display text-xl mt-1">Pelham, Alabama</p>
+                <p className="opacity-60">Email</p>
+                <p className="font-display text-xl mt-1 break-all">
+                  <a href="mailto:board@stratfordplacepelham.org" className="link-underline">
+                    board@stratfordplacepelham.org
+                  </a>
+                </p>
+              </div>
+              <div>
+                <p className="opacity-60">Mailing address</p>
+                <p className="font-display text-xl mt-1">
+                  Stratford Place HOA
+                  <br />
+                  PO Box 474
+                  <br />
+                  Pelham, AL 35124
+                </p>
               </div>
               <div>
                 <p className="opacity-60">Response time</p>

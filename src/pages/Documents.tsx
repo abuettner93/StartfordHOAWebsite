@@ -30,7 +30,8 @@ export default function Documents() {
             >
               <a
                 href={doc.file}
-                download
+                target="_blank"
+                rel="noopener noreferrer"
                 className="grid grid-cols-12 gap-4 lg:gap-8 items-center py-8 lg:py-10 px-2 lg:px-4 transition-colors hover:bg-parchment/60 dark:hover:bg-moss-deep/20"
               >
                 <span className="col-span-2 lg:col-span-1 font-mono text-xs tracking-widest opacity-50">
@@ -50,7 +51,7 @@ export default function Documents() {
                 </div>
                 <div className="col-span-6 lg:col-span-2 flex justify-end">
                   <span className="inline-flex items-center gap-2 font-body text-xs uppercase tracking-widest text-terracotta border border-terracotta/40 px-4 py-2 transition-all group-hover:bg-terracotta group-hover:text-cream">
-                    Download <span aria-hidden>&darr;</span>
+                    Open PDF <span aria-hidden>&rarr;</span>
                   </span>
                 </div>
               </a>
