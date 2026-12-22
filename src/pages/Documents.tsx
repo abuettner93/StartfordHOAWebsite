@@ -44,6 +44,11 @@ export default function Documents() {
                   <p className="font-body text-sm lg:text-base mt-2 text-ink/65 dark:text-parchment/65 max-w-xl leading-relaxed">
                     {doc.description}
                   </p>
+                  {doc.note && (
+                    <p className="font-body text-xs lg:text-sm mt-3 text-ink/55 dark:text-parchment/55 max-w-xl leading-relaxed italic">
+                      {doc.note}
+                    </p>
+                  )}
                 </div>
                 <div className="col-span-6 lg:col-span-2 font-mono text-[11px] tracking-widest uppercase opacity-60">
                   <p>Updated</p>

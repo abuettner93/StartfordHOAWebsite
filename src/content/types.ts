@@ -20,4 +20,5 @@ export type Document = {
   size: string;
   updated: string;
   hidden?: boolean;
+  note?: string;
 };
