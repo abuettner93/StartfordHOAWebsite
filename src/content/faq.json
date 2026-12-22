@@ -30,7 +30,7 @@
     "items": [
       {
         "q": "What are the trash and recycling days?",
-        "a": "Pickup is handled by the City of Pelham. Refer to the city's published schedule for current pickup days."
+        "a": "Trash pickup is Tuesday and Friday mornings. Please check with the City of Pelham for any schedule changes, holidays or special pickup dates."
       },
       {
         "q": "Are short-term rentals allowed?",
@@ -47,7 +47,7 @@
     "items": [
       {
         "q": "How do I reach the board?",
-        "a": "Use the Contact page on this site. Messages route to the board email and are reviewed regularly."
+        "a": "Use the contact form on our [Contact page](/contact), or email board@stratfordplacepelham.org."
       },
       {
         "q": "How are residents notified of meetings?",
